@@ -4,7 +4,6 @@ import { certifications, education, experiences, highlights, profile, skillGroup
 import { WorkIndex } from "@/components/work-index";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
-const resumeName = "Siddhardha_Ravi_AI_Engineering_Resume.docx";
 
 export default function Home() {
   return (
@@ -18,7 +17,7 @@ export default function Home() {
             <a href="#skills">Stack</a>
             <a href="#contact">Contact</a>
           </div>
-          <a className="nav-resume" href={`${basePath}/${resumeName}`} download={resumeName} aria-label="Download Word resume"><Download size={15} /> <span>Résumé</span></a>
+          <a className="nav-resume" href={profile.resumeFile} download={profile.resumeName} aria-label="Download résumé PDF"><Download size={15} /> <span>Résumé</span></a>
         </nav>
       </header>
 
@@ -32,7 +31,7 @@ export default function Home() {
             <p className="hero-description">LLM evaluation, applied machine learning, and the data pipelines that make them reliable.</p>
             <div className="actions">
               <a className="action primary" href="#projects">Explore my work <ArrowDown size={17} /></a>
-              <a className="action secondary" href={`${basePath}/${resumeName}`} download={resumeName}><Download size={17} /> Download résumé</a>
+              <a className="action secondary" href={profile.resumeFile} download={profile.resumeName}><Download size={17} /> Download résumé</a>
             </div>
           </div>
         </section>
@@ -109,7 +108,7 @@ export default function Home() {
             <a className="action primary" href={`mailto:${profile.email}`}><Mail size={17} /> Email me</a>
             <a className="action secondary" href={profile.linkedin}><Linkedin size={17} /> LinkedIn <ArrowUpRight size={15} /></a>
             <a className="action secondary" href="https://github.com/SiddhardhaR"><Github size={17} /> GitHub <ArrowUpRight size={15} /></a>
-            <a className="action secondary" href={`${basePath}/${resumeName}`} download={resumeName}><Download size={17} /> Download résumé</a>
+            <a className="action secondary" href={profile.resumeFile} download={profile.resumeName}><Download size={17} /> Download résumé</a>
           </div>
         </div>
       </footer>

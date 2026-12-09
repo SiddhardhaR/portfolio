@@ -61,7 +61,7 @@ data/portfolio.ts
 Resume download asset:
 
 ```text
-public/Siddhardha_Ravi_Resume.docx
+public/Siddhardha_Ravi_Resume.pdf
 ```
 
 Replace placeholder GitHub/demo links in `components/projects-section.tsx` or extend each project item in `data/portfolio.ts` when final URLs are available.

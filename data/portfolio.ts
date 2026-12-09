@@ -12,6 +12,8 @@ import {
   Wand2
 } from "lucide-react";
 
+const resumeName = "Siddhardha_Ravi_Resume.pdf";
+
 export const profile = {
   name: "Siddhardha Ravi",
   role: "AI/ML Data Engineer & Full Stack Analytics Developer",
@@ -26,7 +28,8 @@ export const profile = {
     "I design production-grade data systems, ML workflows, AI-augmented analytics, immersive research platforms, and interactive tools that turn complex signals into decisions. My work spans scalable data pipelines, MLOps, cloud analytics, LLM evaluation, BI automation, XR prototyping, and human-AI collaboration research.",
   mission:
     "My mission is to make data infrastructure feel dependable, explainable, and useful: pipelines that move cleanly, dashboards that tell the truth quickly, and AI systems that improve human judgment instead of hiding it.",
-  resumeFile: "/portfolio/Siddhardha_Ravi_Resume_Final.docx"
+  resumeName,
+  resumeFile: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/${resumeName}`
 };
 
 export const highlights = [
