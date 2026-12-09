@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
-const siteUrl = "https://siddhardha-ravi.github.io/grand-line-portfolio";
+const siteUrl = "https://siddhardhar.github.io/portfolio/";
+const description = "AI and data engineering portfolio covering LLM evaluation, machine learning, and production data pipelines.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Siddhardha Ravi | AI-Integrated Data Engineer Portfolio",
-  description:
-    "Cinematic portfolio for Siddhardha Ravi, a Data Engineer and AI-integrated analytics developer building data pipelines, LLM evaluation systems, and interactive analytics products.",
+  title: "Siddhardha Ravi | AI & Data Engineering",
+  description,
   keywords: [
     "Siddhardha Ravi",
     "Data Engineer",
@@ -25,24 +25,20 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: "Siddhardha Ravi | Grand Line Developer Journey",
-    description:
-      "A premium cinematic portfolio spanning AI analytics, data engineering, research platforms, and Salesforce delivery.",
+    title: "Siddhardha Ravi | AI & Data Engineering",
+    description,
     siteName: "Siddhardha Ravi Portfolio",
     images: [
       {
-        url: "/og-image.svg",
-        width: 1200,
-        height: 630,
-        alt: "Siddhardha Ravi Grand Line Developer Journey"
+        url: new URL("ai-processor.webp", siteUrl),
+        alt: "Silicon processor and circuit traces"
       }
     ]
   },
   twitter: {
     card: "summary_large_image",
-    title: "Siddhardha Ravi | AI-Integrated Data Engineer",
-    description:
-      "Data pipelines, AI-augmented analytics, LLM evaluation, and cinematic portfolio storytelling."
+    title: "Siddhardha Ravi | AI & Data Engineering",
+    description
   },
   robots: {
     index: true,

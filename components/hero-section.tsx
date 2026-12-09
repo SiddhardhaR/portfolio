@@ -75,9 +75,9 @@ function BountyPoster() {
         <div className="mt-4 font-heading text-xl font-black uppercase">Siddhardha Ravi</div>
         <div className="mt-1 font-mono text-[10px] uppercase tracking-[0.18em]">AI/ML Data Engineer</div>
         <div className="mt-4 rounded-md border border-[#21120a]/25 bg-[#21120a]/10 px-3 py-2 font-heading text-2xl font-black">
-          542.9M
+          +52.13 pts
         </div>
-        <div className="mt-1 font-mono text-[10px] uppercase tracking-[0.16em]">impact bounty</div>
+        <div className="mt-1 font-mono text-[10px] uppercase tracking-[0.16em]">static code quality score gain</div>
       </div>
     </motion.div>
   );

@@ -21,7 +21,7 @@ export const profile = {
   phone: "+1 (512) 850-1761",
   linkedin: "https://www.linkedin.com/in/siddhardha-r-aa7a7b250",
   github: "https://github.com/",
-  tagline: "Building intelligent data journeys across the Grand Line of technology.",
+  tagline: "Building reliable data pipelines and measurable AI systems.",
   summary:
     "I design production-grade data systems, ML workflows, AI-augmented analytics, immersive research platforms, and interactive tools that turn complex signals into decisions. My work spans scalable data pipelines, MLOps, cloud analytics, LLM evaluation, BI automation, XR prototyping, and human-AI collaboration research.",
   mission:
@@ -30,7 +30,7 @@ export const profile = {
 };
 
 export const highlights = [
-  { value: "542.9%", label: "static code quality lift in AI-first refinement research" },
+  { value: "+52.13 pts", label: "static code quality score gain with AI-first refinement" },
   { value: "60%", label: "manual reporting time reduced with AI-generated KPI narratives" },
   { value: "45%", label: "query latency reduction through Redshift warehouse optimization" },
   { value: "97.3%", label: "face-recognition accuracy across a 500-student pilot dataset" }
@@ -49,15 +49,15 @@ export const experiences = [
     company: "TechSemble Inc",
     island: "MLOps Current",
     role: "Data Engineer",
-    period: "Aug 2025 - Present",
-    location: "Hoboken, NJ",
-    impact: "current AI/ML data engineering role",
+    period: "Jun 2025 - Present",
+    location: "Remote, USA",
+    impact: "10M+ records processed daily",
     color: "from-sky-300 to-indigo-500",
     bullets: [
-      "Building scalable data pipelines, ML workflows, and AI-powered solutions that translate complex datasets into business impact.",
-      "Working across cloud data engineering, MLOps, real-time processing, and Generative AI automation patterns.",
-      "Applying Python, SQL, AWS, Snowflake, and machine learning practices to support reliable analytics and operational data products.",
-      "Bringing a research-backed human-AI collaboration lens into production data workflows and model evaluation."
+      "Maintain Python, Airflow, and AWS Glue pipelines that load structured and semi-structured data into Snowflake and Redshift.",
+      "Built dbt data quality checks with Slack and email alerts, helping reduce data incidents by 35%.",
+      "Optimized PySpark batch jobs on AWS EMR, reducing processing latency by 30%.",
+      "Integrated GPT-4 into data quality workflows to generate anomaly reports and summaries for analyst triage."
     ]
   },
   {
@@ -66,7 +66,7 @@ export const experiences = [
     role: "Graduate Research Assistant",
     period: "Aug 2024 - May 2025",
     location: "Montclair, NJ",
-    impact: "542.9% quality improvement",
+    impact: "+52.13 points on the static code quality score",
     color: "from-cyan-400 to-blue-500",
     bullets: [
       "Designed a 4-week empirical study comparing AI-First Refinement, Human-Guided Generation, and Iterative Co-Creation across 100 BigCodeBench programming tasks.",
@@ -192,13 +192,13 @@ export const projects = [
     subtitle: "Master's Thesis Research System",
     icon: Wand2,
     image: "linear-gradient(135deg, rgba(34,211,238,.9), rgba(239,68,68,.65))",
-    metric: "542.9% quality improvement",
+    metric: "+52.13 points on the static code quality score",
     problem:
       "Human-AI coding workflows needed a rigorous way to compare collaboration strategies across models.",
     solution:
       "Created a React/FastAPI research platform for task orchestration, static analysis, cost tracking, and evaluator dashboards.",
     impact:
-      "Supported a 4-week study across 100 tasks and measured a 542.9% lift in static code quality.",
+      "Measured a 52.13-point gain in the static code quality score when humans refined AI-generated solutions in a 4-week study across 100 BigCodeBench tasks.",
     description:
       "A research platform for multi-LLM task ingestion, orchestration, static analysis, cost tracking, before-after code comparison, and quality dashboards.",
     stack: ["Python", "FastAPI", "React", "PostgreSQL", "Radon", "OpenAI API", "Groq API"],
